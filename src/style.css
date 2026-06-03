@@ -1,0 +1,91 @@
+/*cosme-app/src/style.css*/
+body {
+    /*ブラウザが最初から持っている外側の余白を消している。
+    これがないと画面の端に少し白い余白が残る*/
+  margin: 0;
+  /*文字の種類を指定*/
+  font-family: sans-serif;
+  color: #333;
+  background: #fff4f8;
+}
+
+
+
+.app {
+    /*高さを最低でもブラウザ一画面分にする。高さ１００％と言うこと（何それ）*/
+  min-height: 100vh;
+  /*次の三つで、appのパーツを画面の真ん中に置いている*/
+  /*中身を並べたり、中央に寄せやすくする指定*/
+  display: flex;
+  /*縦方向中央に配置する*/
+  align-items: center;
+  /*横方向の中央に配置*/
+  justify-content: center;
+  /*画面の端と中身の間に余白を作っている。
+  スマホなどでパーツ（カード）が端にくっつきすぎないようにしている*/
+  padding: 24px;
+}
+
+.home-card {
+    /*使える横幅いっぱいに広がる*/
+  width: 100%;
+  /*最大横幅を設定。pcで見たときに広がりすぎないように対策している*/
+  max-width: 560px;
+  /*カードの内側に余白を作るなんじゃそら*/
+  padding: 32px;
+  /*角丸*/
+  border-radius: 24px;
+  /*カードの背景色を白にする*/
+  background: #fff;
+  /*カードに影をつける*/
+  box-shadow: 0 12px 32px rgba(230, 120, 160, 0.2);
+  /*カードないの文字を中央揃えにする*/
+  text-align: center;
+}
+
+
+.label {
+    /*外側の余白
+    上左右下の順*/
+  margin: 0 0 8px;
+  /*文字ピンク*/
+  color: #d94f86;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 32px;
+}
+
+.description {
+  margin: 0 0 24px;
+  /*行の高さを文字サイズの１.８倍にする。説明文が二行になった時に、行間が言ったりするんだって*/
+  line-height: 1.8;
+}
+
+.menu {
+/*中のボタンを整列しやすくする*/
+  display: grid;
+  /*ボタン同士の間隔を開ける*/
+  gap: 12px;
+}
+
+button {/*全てのボタンに効く*/
+  padding: 14px 16px;
+  /*ボタンに元々ある枠線を消す*/
+  border: none;
+  border-radius: 999px;
+  background: #e85d95;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  /*マウスを乗せた時、カーソルを手の形にする押せるってわかりやすくなる*/
+  cursor: pointer;
+}
+
+/*ボタンにマウスを乗せた時にちょっと濃いめの色になる*/
+button:hover {
+  background: #d94f86;
+}
